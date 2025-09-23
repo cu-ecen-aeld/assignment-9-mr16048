@@ -6,7 +6,7 @@
 ##############################################################
 
 #TODO: Fill up the contents below in order to reference your assignment 3 git contents
-AESD_CHARDRIVER_VERSION =  6f20e5814dd6ab887e7d310da8c701aae80775a9 
+AESD_CHARDRIVER_VERSION = 894528ad4cf5b76902ab263844599d3c1f074a23
 # Note: Be sure to reference the *ssh* repository URL here (not https) to work properly
 # with ssh keys and the automated build/test system.
 # Your site should start with git@github.com:
